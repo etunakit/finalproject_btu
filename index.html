@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Career Finder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <div class="logo">CareerFinder</div>
+
+        <ul>
+            <li><a href="#home">მთავარი</a></li>
+            <li><a href="#careers">პროფესიები</a></li>
+            <li><a href="#quiz">ტესტი</a></li>
+            <li><a href="#contact">კონტაქტი</a></li>
+        </ul>
+
+        <button class="login-btn">Log In</button>
+    </nav>
+
+    <section class="hero" id="home">
+
+        <div class="hero-text">
+
+            <h1>
+                BUILD<br>
+                YOUR FUTURE
+            </h1>
+
+            <p>
+                აღმოაჩინე შენთვის შესაფერისი პროფესია
+                ინტერესებისა და უნარების მიხედვით.
+            </p>
+
+            <button onclick="scrollToQuiz()">
+                Start Your Journey
+            </button>
+
+        </div>
+
+        <div class="hero-image">
+
+            <img
+            src="images/first photo.webp"
+            alt="student">
+
+        </div>
+
+    </section>
+
+    <section class="cards-section" id="careers">
+
+        <div class="card">
+
+            <img src="images/programmer.png">
+
+            <h3>პროგრამისტი</h3>
+
+            <p>
+                ქმნის ვებსაიტებსა და აპლიკაციებს.
+            </p>
+
+        </div>
+
+        <div class="card">
+
+            <img src="images/designer.webp">
+
+            <h3>დიზაინერი</h3>
+
+            <p>
+                ქმნის ვიზუალურ კონტენტს.
+            </p>
+
+        </div>
+
+        <div class="card">
+
+            <img src="images/marketologist.webp">
+
+            <h3>მარკეტოლოგი</h3>
+
+            <p>
+                მართავს რეკლამასა და ბრენდს.
+            </p>
+
+        </div>
+
+        <div class="card">
+
+            <img src="images/doctor.webp">
+
+            <h3>ექიმი</h3>
+
+            <p>
+                ზრუნავს ადამიანების ჯანმრთელობაზე.
+            </p>
+
+        </div>
+
+        <div class="card">
+
+            <img src="images/accountant.jpg">
+
+            <h3>ფინანსისტი</h3>
+
+            <p>
+                მართავს ფინანსებსა და ბიუჯეტს.
+            </p>
+
+        </div>
+
+        <div class="card">
+
+            <img src="images/lawer.jpg">
+
+            <h3>იურისტი</h3>
+
+            <p>
+                მუშაობს სამართლის სფეროში.
+            </p>
+
+        </div>
+
+    </section>
+
+    <section class="quiz-section" id="quiz">
+
+        <h2>პროფესიის ტესტი</h2>
+
+        <div class="quiz-box">
+
+            <label>სახელი</label>
+            <input type="text" id="name">
+
+            <label>ტექნოლოგიები გაინტერესებს?</label>
+            <select id="q1">
+                <option value="0">აირჩიე</option>
+                <option value="it">დიახ</option>
+                <option value="0">არა</option>
+            </select>
+
+            <label>ხატვა და დიზაინი გიყვარს?</label>
+            <select id="q2">
+                <option value="0">აირჩიე</option>
+                <option value="design">დიახ</option>
+                <option value="0">არა</option>
+            </select>
+
+            <label>ადამიანებთან ურთიერთობა მოგწონს?</label>
+            <select id="q3">
+                <option value="0">აირჩიე</option>
+                <option value="marketing">დიახ</option>
+                <option value="0">არა</option>
+            </select>
+
+            <label>მედიცინა გაინტერესებს?</label>
+            <select id="q4">
+                <option value="0">აირჩიე</option>
+                <option value="doctor">დიახ</option>
+                <option value="0">არა</option>
+            </select>
+
+            <label>ციფრებთან მუშაობა მოგწონს?</label>
+            <select id="q5">
+                <option value="0">აირჩიე</option>
+                <option value="finance">დიახ</option>
+                <option value="0">არა</option>
+            </select>
+
+            <button onclick="showResult()">
+                შედეგის ნახვა
+            </button>
+
+            <div id="result"></div>
+
+        </div>
+
+    </section>
+
+    <footer id="contact">
+
+        <h3>CareerFinder</h3>
+
+        <p>Email: info@careerfinder.com</p>
+
+        <p>© 2026 All Rights Reserved</p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
